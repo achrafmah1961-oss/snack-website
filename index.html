@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Snack Atlas - برغر، طاكوس، بيتزا وسندويتشات بطعم رائع." />
+  <title>Snack Atlas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="#home">Snack <span>Atlas</span></a>
+      <button class="menu-toggle" aria-label="فتح القائمة">☰</button>
+      <nav class="nav">
+        <a href="#home">الرئيسية</a>
+        <a href="#menu">المينيو</a>
+        <a href="#offers">العروض</a>
+        <a href="#about">علينا</a>
+        <a href="#contact">التواصل</a>
+      </nav>
+      <a class="btn btn-small" href="https://wa.me/212600000000" target="_blank" rel="noopener">طلب عبر واتساب</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="eyebrow">مرحبا بكم في Snack Atlas</span>
+          <h1>نكهة زوينة، جودة عالية، وثمن مناسب</h1>
+          <p>برغر، طاكوس، بيتزا وسندويتشات محضرين بمكونات طازجة وبخدمة سريعة.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#menu">شوف المينيو</a>
+            <a class="btn btn-outline" href="tel:+212600000000">اتصل بنا</a>
+          </div>
+          <div class="hero-points">
+            <span>✓ توصيل سريع</span>
+            <span>✓ مكونات طازجة</span>
+            <span>✓ طلب سهل</span>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="food-emoji">🍔</div>
+          <h3>عرض اليوم</h3>
+          <p>برغر دوبل + فريت + مشروب</p>
+          <strong>49 درهم</strong>
+          <a class="btn full" href="https://wa.me/212600000000?text=سلام، بغيت نطلب عرض اليوم" target="_blank" rel="noopener">اطلب دابا</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="menu">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">المينيو</span>
+          <h2>اختار الوجبة ديالك</h2>
+          <p>تقدر تبدل الأسماء والأثمنة بسهولة من ملف الموقع.</p>
+        </div>
+
+        <div class="menu-filters">
+          <button class="filter active" data-filter="all">الكل</button>
+          <button class="filter" data-filter="burger">برغر</button>
+          <button class="filter" data-filter="tacos">طاكوس</button>
+          <button class="filter" data-filter="pizza">بيتزا</button>
+          <button class="filter" data-filter="drinks">مشروبات</button>
+        </div>
+
+        <div class="menu-grid">
+          <article class="menu-card" data-category="burger">
+            <div class="menu-icon">🍔</div>
+            <div>
+              <h3>برغر كلاسيك</h3>
+              <p>لحم، جبن، خس، طماطم وصوص الدار.</p>
+            </div>
+            <strong>35 درهم</strong>
+          </article>
+
+          <article class="menu-card" data-category="burger">
+            <div class="menu-icon">🍔</div>
+            <div>
+              <h3>برغر دوبل</h3>
+              <p>جوج قطع لحم، جبن دوبل وصوص خاص.</p>
+            </div>
+            <strong>49 درهم</strong>
+          </article>
+
+          <article class="menu-card" data-category="tacos">
+            <div class="menu-icon">🌯</div>
+            <div>
+              <h3>طاكوس دجاج</h3>
+              <p>دجاج، فريت، جبن وصوص من اختيارك.</p>
+            </div>
+            <strong>39 درهم</strong>
+          </article>
+
+          <article class="menu-card" data-category="tacos">
+            <div class="menu-icon">🌯</div>
+            <div>
+              <h3>طاكوس ميكس</h3>
+              <p>دجاج ولحم مفروم مع جبن وصوص.</p>
+            </div>
+            <strong>45 درهم</strong>
+          </article>
+
+          <article class="menu-card" data-category="pizza">
+            <div class="menu-icon">🍕</div>
+            <div>
+              <h3>بيتزا مارغريتا</h3>
+              <p>صلصة الطماطم، موزاريلا وأعشاب.</p>
+            </div>
+            <strong>32 درهم</strong>
+          </article>
+
+          <article class="menu-card" data-category="pizza">
+            <div class="menu-icon">🍕</div>
+            <div>
+              <h3>بيتزا دجاج</h3>
+              <p>دجاج، فلفلة، زيتون وجبن.</p>
+            </div>
+            <strong>45 درهم</strong>
+          </article>
+
+          <article class="menu-card" data-category="drinks">
+            <div class="menu-icon">🥤</div>
+            <div>
+              <h3>مشروب غازي</h3>
+              <p>اختيارك من المشروبات الباردة.</p>
+            </div>
+            <strong>8 دراهم</strong>
+          </article>
+
+          <article class="menu-card" data-category="drinks">
+            <div class="menu-icon">🍊</div>
+            <div>
+              <h3>عصير برتقال</h3>
+              <p>عصير طبيعي ومحضر في الحين.</p>
+            </div>
+            <strong>15 درهم</strong>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section offers" id="offers">
+      <div class="container">
+        <div class="section-head light">
+          <span class="eyebrow">العروض</span>
+          <h2>عروض كتستاهل</h2>
+        </div>
+        <div class="offer-grid">
+          <div class="offer-card">
+            <span>عرض 1</span>
+            <h3>طاكوس + فريت + مشروب</h3>
+            <p>عرض اقتصادي ومشبع.</p>
+            <strong>49 درهم</strong>
+          </div>
+          <div class="offer-card featured">
+            <span>الأكثر طلبا</span>
+            <h3>جوج برغر + جوج مشروبات</h3>
+            <p>مثالي لجوج أشخاص.</p>
+            <strong>79 درهم</strong>
+          </div>
+          <div class="offer-card">
+            <span>عرض العائلة</span>
+            <h3>بيتزا كبيرة + فريت + 4 مشروبات</h3>
+            <p>اختيار مناسب للعائلة.</p>
+            <strong>119 درهم</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div>
+          <span class="eyebrow">علينا</span>
+          <h2>سناك قريب ليك وبجودة كتستاهل</h2>
+          <p>كنحضرو الوجبات ديالنا بعناية وبمكونات طازجة، وكنركزو على النظافة، السرعة والطعم اللي يخليك ترجع عندنا مرة أخرى.</p>
+          <div class="stats">
+            <div><strong>+1000</strong><span>زبون فرحان</span></div>
+            <div><strong>15 min</strong><span>متوسط التحضير</span></div>
+            <div><strong>7/7</strong><span>مفتوحين</span></div>
+          </div>
+        </div>
+        <div class="about-box">
+          <h3>أوقات العمل</h3>
+          <p>الاثنين - الأحد</p>
+          <strong>12:00 - 00:00</strong>
+          <hr />
+          <p>التوصيل متوفر داخل المدينة</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <span class="eyebrow">تواصل معنا</span>
+          <h2>الطلب ديالك غير برسالة</h2>
+          <p>بدل رقم الهاتف والعنوان بالمعلومات ديال السناك ديالك.</p>
+        </div>
+        <div class="contact-card">
+          <a href="tel:+212600000000">📞 06 00 00 00 00</a>
+          <a href="https://wa.me/212600000000" target="_blank" rel="noopener">💬 واتساب</a>
+          <span>📍 وسط المدينة، المغرب</span>
+          <a href="https://maps.google.com" target="_blank" rel="noopener">🗺️ فتح الخريطة</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-wrap">
+      <p>© <span id="year"></span> Snack Atlas. جميع الحقوق محفوظة.</p>
+      <p>تصميم عصري ومتجاوب مع الهاتف.</p>
+    </div>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/212600000000?text=سلام، بغيت نطلب من Snack Atlas" target="_blank" rel="noopener" aria-label="واتساب">💬</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
